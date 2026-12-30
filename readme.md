@@ -31,7 +31,7 @@ See our full [Security Statement](./SECURITY.md).
 
 ## 🔗 Download & Source
 
-- 🔽 **Website & Installer**: [https://rboost-pro.github.io](https://rboost-pro.github.io)  
+- 🔽 **Website & Installer**: [https://mrrandomish.github.io](https://mrrandomish.github.io)  
 - 🛠️ **Source Code**: Linked on the homepage  
 
 ---

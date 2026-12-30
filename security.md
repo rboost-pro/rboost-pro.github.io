@@ -24,7 +24,7 @@ This document outlines RBoost’s commitment to being a transparent, secure, and
 
 ## 🔗 Safe Access Points
 
-- ✅ Official Website: [https://rboost-pro.github.io](https://rboost-pro.github.io)
+- ✅ Official Website: [https://mrrandomish.github.io](https://mrrandomish.github.io)
 - ✅ Source Code: Public and linked on homepage
 - ✅ No third-party mirrors or downloaders required
 
